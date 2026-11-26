@@ -18,16 +18,24 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header class="site-header">
-    <h1>Anass Lasry</h1>
-    <p class="role">SRE / DevOps Engineer</p>
-    <div class="contact-bar">
-      <span class="i18n" data-en="📍 Casablanca, Morocco" data-fr="📍 Casablanca, Maroc">📍 Casablanca, Morocco</span>
-      <a href="tel:+212708959256">📞 +212 7 08 95 92 56</a>
-      <a href="mailto:anasslasrypro@gmail.com">✉️ anasslasrypro@gmail.com</a>
-      <a href="https://linkedin.com/in/anass-lasry" target="_blank" rel="noopener">💼 LinkedIn</a>
-      <a href="https://towproj.github.io/tow/" target="_blank" rel="noopener">🛠️ tow</a>
-    </div>
+  <!-- Icon sprite (Feather icons, MIT) -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-github" viewBox="0 0 24 24"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></symbol>
+    <symbol id="i-box" viewBox="0 0 24 24"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><polyline points="3.27 6.96 12 12.01 20.73 6.96"/><line x1="12" y1="22.08" x2="12" y2="12"/></symbol>
+    <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8" r="7"/><polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></symbol>
+    <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+  </svg>
+
+  <div class="topbar">
+    <span class="topbar-name">Anass Lasry</span>
     <div class="lang-toggle">
       <button id="btn-en" class="active" onclick="setLang('en')" title="English">
         <img src="https://flagcdn.com/w20/gb.png" alt="UK" class="flag-icon">
@@ -36,17 +44,71 @@
         <img src="https://flagcdn.com/w20/fr.png" alt="France" class="flag-icon">
       </button>
     </div>
+  </div>
+
+  <header class="hero">
+    <div class="avatar">
+      <span class="avatar-initials">AL</span>
+      <img src="photo.jpg" alt="Anass Lasry" onerror="this.remove()">
+    </div>
+    <div class="hero-text">
+      <h1>Anass Lasry</h1>
+      <p class="role i18n" data-en="SRE / DevOps Engineer · CKA" data-fr="Ingénieur SRE / DevOps · CKA">SRE / DevOps Engineer · CKA</p>
+      <p class="hero-pitch i18n" data-en="Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters." data-fr="Créateur de tow, un outil open-source en Go qui gère le cycle de vie de clusters Kubernetes multi-cloud.">Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters.</p>
+      <p class="availability"><span class="dot"></span><span class="i18n" data-en="Available immediately · open to relocation" data-fr="Disponible immédiatement · ouvert à la relocalisation">Available immediately · open to relocation</span></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="Anass_Lasry_Resume.pdf" data-href-en="Anass_Lasry_Resume.pdf" data-href-fr="Anass_Lasry_CV.pdf" download>
+          <svg class="icon"><use href="#i-download"/></svg><span class="i18n" data-en="Download CV" data-fr="Télécharger le CV">Download CV</span>
+        </a>
+        <a class="btn" href="https://github.com/lasryanass" target="_blank" rel="noopener">
+          <svg class="icon"><use href="#i-github"/></svg>GitHub
+        </a>
+        <a class="btn" href="mailto:anasslasrypro@gmail.com">
+          <svg class="icon"><use href="#i-mail"/></svg>Email
+        </a>
+      </div>
+      <ul class="contact-bar">
+        <li><svg class="icon"><use href="#i-pin"/></svg><span class="i18n" data-en="Casablanca, Morocco" data-fr="Casablanca, Maroc">Casablanca, Morocco</span></li>
+        <li><a href="tel:+212708959256"><svg class="icon"><use href="#i-phone"/></svg>+212 7 08 95 92 56</a></li>
+        <li><a href="mailto:anasslasrypro@gmail.com"><svg class="icon"><use href="#i-mail"/></svg>anasslasrypro@gmail.com</a></li>
+        <li><a href="https://linkedin.com/in/anass-lasry" target="_blank" rel="noopener"><svg class="icon"><use href="#i-linkedin"/></svg>LinkedIn</a></li>
+        <li><a href="https://towproj.github.io/tow/" target="_blank" rel="noopener"><svg class="icon"><use href="#i-box"/></svg>tow</a></li>
+      </ul>
+    </div>
   </header>
 
   <main id="content-en">
+    <section class="highlights" aria-label="Highlights">
+      <a class="highlight" href="https://www.credly.com/badges/a8597c57-a34b-4f57-ac9a-a76398a6cc36/public_url" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-award"/></svg>
+        <strong>CKA</strong>
+        <span>Certified Kubernetes Administrator</span>
+      </a>
+      <div class="highlight">
+        <svg class="icon"><use href="#i-check"/></svg>
+        <strong>469/469</strong>
+        <span>Kubernetes conformance tests on AWS and GCP</span>
+      </div>
+      <a class="highlight" href="https://www.bestpractices.dev/projects/16808" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-shield"/></svg>
+        <strong>OpenSSF</strong>
+        <span>Best Practices badge for tow</span>
+      </a>
+      <div class="highlight">
+        <svg class="icon"><use href="#i-briefcase"/></svg>
+        <strong>Tenable · Worldline</strong>
+        <span>SRE / DevOps in production</span>
+      </div>
+    </section>
+
     <section class="profile">
       <h2>Profile</h2>
-      <p>SRE / DevOps Engineer (IMT Atlantique, INPT), Certified Kubernetes Administrator (CKA), with production experience at Tenable and Worldline in observability, CI/CD automation and cloud infrastructure. Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters. Available immediately and open to relocation.</p>
+      <p>SRE / DevOps Engineer (IMT Atlantique, INPT), Certified Kubernetes Administrator (CKA), with production experience at Tenable and Worldline in observability, CI/CD automation and cloud infrastructure.</p>
     </section>
 
     <section class="project">
       <h2>Open Source Project</h2>
-      <div class="project-card">
+      <div class="project-card card">
         <div class="card-head">
           <img src="logos/tow.svg" alt="tow logo" class="logo">
           <div>
@@ -59,7 +121,14 @@
         <div class="tech-tags">
           <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenTofu</span><span class="tech-tag">AWS</span><span class="tech-tag">GCP</span><span class="tech-tag">Azure</span><span class="tech-tag">Proxmox</span><span class="tech-tag">Cilium</span><span class="tech-tag">GitHub Actions</span>
         </div>
-        <p class="motivation">I built tow to learn Go and CLI design by solving a real problem: running Kubernetes the same way everywhere. tow is cloud-agnostic and pluggable. The same cluster file works on AWS, GCP, Azure, Proxmox or bare metal, with your choice of distribution (kubeadm or k3s), network (Cilium, Calico, flannel), storage (local-path, OpenEBS, Longhorn, NFS, SMB, cloud and Proxmox disks) and container runtime (containerd or CRI-O).</p>
+        <p class="motivation">I built tow to learn Go and CLI design by solving a real problem: running Kubernetes the same way everywhere. tow is cloud-agnostic and pluggable: the same cluster file works with your choice of:</p>
+        <dl class="spec">
+          <div><dt>Platform</dt><dd><span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Azure</span><span class="chip">Proxmox</span><span class="chip">Bare metal</span></dd></div>
+          <div><dt>Distribution</dt><dd><span class="chip">kubeadm</span><span class="chip">k3s</span></dd></div>
+          <div><dt>Network</dt><dd><span class="chip">Cilium</span><span class="chip">Calico</span><span class="chip">flannel</span></dd></div>
+          <div><dt>Storage</dt><dd><span class="chip">local-path</span><span class="chip">OpenEBS</span><span class="chip">Longhorn</span><span class="chip">NFS</span><span class="chip">SMB</span><span class="chip">Cloud &amp; Proxmox disks</span></dd></div>
+          <div><dt>Runtime</dt><dd><span class="chip">containerd</span><span class="chip">CRI-O</span></dd></div>
+        </dl>
         <ul>
           <li>Designed and built in Go a declarative Kubernetes lifecycle tool: provisioning with OpenTofu, upgrades and teardown on demand.</li>
           <li>Validated cluster reliability: kubeadm clusters pass the official Kubernetes conformance suite (469/469) on AWS and GCP after a full lifecycle including an upgrade.</li>
@@ -67,39 +136,55 @@
           <li>Built a secure release pipeline: GitHub Actions CI, GoReleaser, signed apt/yum repositories, cosign signatures, SBOMs; earned the OpenSSF Best Practices badge.</li>
         </ul>
         <p class="snippet-label">Example: a cluster on your own machines</p>
-        <div class="code-window">
-          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
-          <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
+        <div class="code-grid">
+          <div class="code-window">
+            <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
+            <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
 <span class="k">kind</span>: <span class="v">Cluster</span>
 <span class="k">metadata</span>:
   <span class="k">name</span>: <span class="v">lab</span>
 <span class="k">spec</span>:
-  <span class="k">flavor</span>: <span class="v">homelab</span>        <span class="c"># preset: k3s, flannel, traefik…</span>
+  <span class="c"># preset: k3s, flannel, traefik…</span>
+  <span class="k">flavor</span>: <span class="v">homelab</span>
   <span class="k">infrastructure</span>:
-    <span class="k">provider</span>: <span class="v">byoh</span>       <span class="c"># or aws, gcp, azure, proxmox, local</span>
+    <span class="c"># or aws, gcp, azure, proxmox, local</span>
+    <span class="k">provider</span>: <span class="v">byoh</span>
     <span class="k">access</span>:
       <span class="k">ssh</span>: {<span class="k">user</span>: <span class="v">pi</span>}
   <span class="k">controlPlane</span>:
-    <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.10</span>}]
+    <span class="k">machines</span>:
+      - <span class="k">host</span>: <span class="n">192.168.1.10</span>
   <span class="k">workers</span>:
     - <span class="k">name</span>: <span class="v">pis</span>
-      <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.11</span>}, {<span class="k">host</span>: <span class="n">192.168.1.12</span>}]</code></pre>
+      <span class="k">machines</span>:
+        - <span class="k">host</span>: <span class="n">192.168.1.11</span>
+        - <span class="k">host</span>: <span class="n">192.168.1.12</span></code></pre>
+          </div>
+          <div class="code-window">
+            <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
+            <pre><code><span class="c"># preview, creates nothing</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>
+
+<span class="c"># build, or update after editing</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml
+
+<span class="c"># machines, nodes, stuck pods</span>
+<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab
+
+<span class="c"># tear it all down</span>
+<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab</code></pre>
+          </div>
         </div>
-        <div class="code-window">
-          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
-          <pre><code><span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>  <span class="c"># preview, creates nothing</span>
-<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml            <span class="c"># build, or update after editing</span>
-<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab            <span class="c"># machines, nodes, stuck pods</span>
-<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab            <span class="c"># tear it all down</span></code></pre>
+        <div class="card-actions">
+          <a id="tow-docs-link" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="btn btn-primary"><svg class="icon"><use href="#i-book"/></svg>Documentation</a>
+          <a id="tow-link" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="btn"><svg class="icon"><use href="#i-github"/></svg>View on GitHub</a>
         </div>
-        <a id="tow-docs-link" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="github-btn">📖 Documentation</a>
-        <a id="tow-link" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="github-btn">🔗 View on GitHub</a>
       </div>
     </section>
 
     <section class="experience">
       <h2>Experience</h2>
-      <div class="job">
+      <div class="job card">
         <div class="card-head">
           <img src="logos/worldline.png" alt="Worldline logo" class="logo">
           <div>
@@ -118,7 +203,7 @@
           <li>Designed interactive Power BI dashboards integrated into Teams. Kept data handling GDPR-compliant.</li>
         </ul>
       </div>
-      <div class="job">
+      <div class="job card">
         <div class="card-head">
           <img src="logos/tenable.svg" alt="Tenable logo" class="logo">
           <div>
@@ -156,7 +241,7 @@
 
     <section class="education">
       <h2>Education</h2>
-      <div class="edu">
+      <div class="edu card">
         <div class="card-head">
           <img src="logos/imt-atlantique.svg" alt="IMT Atlantique logo" class="logo logo-wide">
           <div>
@@ -165,7 +250,7 @@
           </div>
         </div>
       </div>
-      <div class="edu">
+      <div class="edu card">
         <div class="card-head">
           <img src="logos/inpt.png" alt="INPT logo" class="logo logo-wide">
           <div>
@@ -178,14 +263,37 @@
   </main>
 
   <main id="content-fr" style="display:none;">
+    <section class="highlights" aria-label="Points clés">
+      <a class="highlight" href="https://www.credly.com/badges/a8597c57-a34b-4f57-ac9a-a76398a6cc36/public_url" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-award"/></svg>
+        <strong>CKA</strong>
+        <span>Certified Kubernetes Administrator</span>
+      </a>
+      <div class="highlight">
+        <svg class="icon"><use href="#i-check"/></svg>
+        <strong>469/469</strong>
+        <span>Tests de conformité Kubernetes sur AWS et GCP</span>
+      </div>
+      <a class="highlight" href="https://www.bestpractices.dev/projects/16808" target="_blank" rel="noopener">
+        <svg class="icon"><use href="#i-shield"/></svg>
+        <strong>OpenSSF</strong>
+        <span>Badge Best Practices pour tow</span>
+      </a>
+      <div class="highlight">
+        <svg class="icon"><use href="#i-briefcase"/></svg>
+        <strong>Tenable · Worldline</strong>
+        <span>SRE / DevOps en production</span>
+      </div>
+    </section>
+
     <section class="profile">
       <h2>Profil</h2>
-      <p>Ingénieur SRE / DevOps (IMT Atlantique, INPT), certifié Kubernetes (CKA), avec une expérience en production chez Tenable et Worldline : observabilité, automatisation CI/CD et infrastructure cloud. Créateur de tow, un outil open-source en Go qui gère le cycle de vie de clusters Kubernetes multi-cloud. Disponible immédiatement et ouvert à la relocalisation.</p>
+      <p>Ingénieur SRE / DevOps (IMT Atlantique, INPT), certifié Kubernetes (CKA), avec une expérience en production chez Tenable et Worldline : observabilité, automatisation CI/CD et infrastructure cloud.</p>
     </section>
 
     <section class="project">
       <h2>Projet Open Source</h2>
-      <div class="project-card">
+      <div class="project-card card">
         <div class="card-head">
           <img src="logos/tow.svg" alt="Logo tow" class="logo">
           <div>
@@ -198,7 +306,14 @@
         <div class="tech-tags">
           <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenTofu</span><span class="tech-tag">AWS</span><span class="tech-tag">GCP</span><span class="tech-tag">Azure</span><span class="tech-tag">Proxmox</span><span class="tech-tag">Cilium</span><span class="tech-tag">GitHub Actions</span>
         </div>
-        <p class="motivation">J'ai créé tow pour apprendre Go et la conception d'outils en ligne de commande en résolvant un vrai problème : faire tourner Kubernetes de la même façon partout. tow est agnostique du cloud et modulaire : le même fichier de cluster fonctionne sur AWS, GCP, Azure, Proxmox ou bare metal, avec le choix de la distribution (kubeadm ou k3s), du réseau (Cilium, Calico, flannel), du stockage (local-path, OpenEBS, Longhorn, NFS, SMB, disques cloud et Proxmox) et du runtime de conteneurs (containerd ou CRI-O).</p>
+        <p class="motivation">J'ai créé tow pour apprendre Go et la conception d'outils en ligne de commande en résolvant un vrai problème : faire tourner Kubernetes de la même façon partout. tow est agnostique du cloud et modulaire : le même fichier de cluster fonctionne avec le choix de :</p>
+        <dl class="spec">
+          <div><dt>Plateforme</dt><dd><span class="chip">AWS</span><span class="chip">GCP</span><span class="chip">Azure</span><span class="chip">Proxmox</span><span class="chip">Bare metal</span></dd></div>
+          <div><dt>Distribution</dt><dd><span class="chip">kubeadm</span><span class="chip">k3s</span></dd></div>
+          <div><dt>Réseau</dt><dd><span class="chip">Cilium</span><span class="chip">Calico</span><span class="chip">flannel</span></dd></div>
+          <div><dt>Stockage</dt><dd><span class="chip">local-path</span><span class="chip">OpenEBS</span><span class="chip">Longhorn</span><span class="chip">NFS</span><span class="chip">SMB</span><span class="chip">Disques cloud et Proxmox</span></dd></div>
+          <div><dt>Runtime</dt><dd><span class="chip">containerd</span><span class="chip">CRI-O</span></dd></div>
+        </dl>
         <ul>
           <li>Conception et développement en Go d'un outil déclaratif de gestion du cycle de vie Kubernetes : provisionnement avec OpenTofu, mises à jour et suppression à la demande.</li>
           <li>Validation de la fiabilité des clusters créés : ils passent la suite officielle de conformité Kubernetes (469/469) sur AWS et GCP, après un cycle de vie complet incluant une mise à jour.</li>
@@ -206,39 +321,55 @@
           <li>Mise en place d'une chaîne de release sécurisée : CI GitHub Actions, GoReleaser, dépôts apt/yum signés, signatures cosign, SBOM ; badge OpenSSF Best Practices obtenu.</li>
         </ul>
         <p class="snippet-label">Exemple : un cluster sur vos propres machines</p>
-        <div class="code-window">
-          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
-          <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
+        <div class="code-grid">
+          <div class="code-window">
+            <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
+            <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
 <span class="k">kind</span>: <span class="v">Cluster</span>
 <span class="k">metadata</span>:
   <span class="k">name</span>: <span class="v">lab</span>
 <span class="k">spec</span>:
-  <span class="k">flavor</span>: <span class="v">homelab</span>        <span class="c"># préréglage : k3s, flannel, traefik…</span>
+  <span class="c"># préréglage : k3s, flannel, traefik…</span>
+  <span class="k">flavor</span>: <span class="v">homelab</span>
   <span class="k">infrastructure</span>:
-    <span class="k">provider</span>: <span class="v">byoh</span>       <span class="c"># ou aws, gcp, azure, proxmox, local</span>
+    <span class="c"># ou aws, gcp, azure, proxmox, local</span>
+    <span class="k">provider</span>: <span class="v">byoh</span>
     <span class="k">access</span>:
       <span class="k">ssh</span>: {<span class="k">user</span>: <span class="v">pi</span>}
   <span class="k">controlPlane</span>:
-    <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.10</span>}]
+    <span class="k">machines</span>:
+      - <span class="k">host</span>: <span class="n">192.168.1.10</span>
   <span class="k">workers</span>:
     - <span class="k">name</span>: <span class="v">pis</span>
-      <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.11</span>}, {<span class="k">host</span>: <span class="n">192.168.1.12</span>}]</code></pre>
+      <span class="k">machines</span>:
+        - <span class="k">host</span>: <span class="n">192.168.1.11</span>
+        - <span class="k">host</span>: <span class="n">192.168.1.12</span></code></pre>
+          </div>
+          <div class="code-window">
+            <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
+            <pre><code><span class="c"># aperçu, rien n'est créé</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>
+
+<span class="c"># crée, ou met à jour après modification</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml
+
+<span class="c"># machines, nœuds, pods bloqués</span>
+<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab
+
+<span class="c"># supprime tout</span>
+<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab</code></pre>
+          </div>
         </div>
-        <div class="code-window">
-          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
-          <pre><code><span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>  <span class="c"># aperçu, rien n'est créé</span>
-<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml            <span class="c"># crée, ou met à jour après modification</span>
-<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab            <span class="c"># machines, nœuds, pods bloqués</span>
-<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab            <span class="c"># supprime tout</span></code></pre>
+        <div class="card-actions">
+          <a id="tow-docs-link-fr" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="btn btn-primary"><svg class="icon"><use href="#i-book"/></svg>Documentation</a>
+          <a id="tow-link-fr" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="btn"><svg class="icon"><use href="#i-github"/></svg>Voir sur GitHub</a>
         </div>
-        <a id="tow-docs-link-fr" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="github-btn">📖 Documentation</a>
-        <a id="tow-link-fr" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="github-btn">🔗 Voir sur GitHub</a>
       </div>
     </section>
 
     <section class="experience">
       <h2>Expérience</h2>
-      <div class="job">
+      <div class="job card">
         <div class="card-head">
           <img src="logos/worldline.png" alt="Logo Worldline" class="logo">
           <div>
@@ -257,7 +388,7 @@
           <li>Conception de tableaux de bord Power BI interactifs intégrés à Teams. Traitement des données conforme au RGPD.</li>
         </ul>
       </div>
-      <div class="job">
+      <div class="job card">
         <div class="card-head">
           <img src="logos/tenable.svg" alt="Logo Tenable" class="logo">
           <div>
@@ -295,7 +426,7 @@
 
     <section class="education">
       <h2>Formation</h2>
-      <div class="edu">
+      <div class="edu card">
         <div class="card-head">
           <img src="logos/imt-atlantique.svg" alt="Logo IMT Atlantique" class="logo logo-wide">
           <div>
@@ -304,7 +435,7 @@
           </div>
         </div>
       </div>
-      <div class="edu">
+      <div class="edu card">
         <div class="card-head">
           <img src="logos/inpt.png" alt="Logo INPT" class="logo logo-wide">
           <div>
@@ -317,9 +448,10 @@
   </main>
 
   <footer class="site-footer">
-    <a href="Anass_Lasry_Resume.pdf" download class="download-btn">📄 Download Resume (EN)</a>
-    <a href="Anass_Lasry_CV.pdf" download class="download-btn">📄 Télécharger le CV (FR)</a>
-    <p class="copyright">© 2026 Anass Lasry. Built with ❤️ & static HTML/CSS/JS.</p>
+    <div class="footer-actions">
+      <a href="Anass_Lasry_Resume.pdf" download class="btn"><svg class="icon"><use href="#i-download"/></svg>Download Resume (EN)</a>
+      <a href="Anass_Lasry_CV.pdf" download class="btn"><svg class="icon"><use href="#i-download"/></svg>Télécharger le CV (FR)</a>
+    </div>
   </footer>
 
   <script src="script.js"></script>
