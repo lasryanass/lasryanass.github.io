@@ -7,6 +7,11 @@ function setLang(lang) {
   document.getElementById('btn-en').classList.toggle('active', lang === 'en');
   document.getElementById('btn-fr').classList.toggle('active', lang === 'fr');
   
+  // Swap shared header text (e.g. location) that has per-language variants
+  document.querySelectorAll('.i18n').forEach(el => {
+    el.textContent = el.dataset[lang];
+  });
+
   // Update page language attribute for accessibility/SEO
   document.documentElement.lang = lang;
 }

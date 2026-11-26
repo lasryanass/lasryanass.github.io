@@ -4,7 +4,15 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Anass Lasry | SRE / DevOps Engineer</title>
-  <meta name="description" content="Resume & Portfolio of Anass Lasry, SRE/DevOps Engineer specializing in observability, CI/CD automation, and cloud infrastructure.">
+  <meta name="description" content="SRE / DevOps Engineer, CKA. Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://lasryanass.github.io/">
+  <meta property="og:title" content="Anass Lasry | SRE / DevOps Engineer">
+  <meta property="og:description" content="SRE / DevOps Engineer, CKA. Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters.">
+  <meta property="og:image" content="https://lasryanass.github.io/preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="627">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="style.css">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -14,10 +22,11 @@
     <h1>Anass Lasry</h1>
     <p class="role">SRE / DevOps Engineer</p>
     <div class="contact-bar">
-      <span>📍 Paris, France</span>
-      <a href="tel:+33744409031">📞 +33 7 44 40 90 31</a>
+      <span class="i18n" data-en="📍 Casablanca, Morocco" data-fr="📍 Casablanca, Maroc">📍 Casablanca, Morocco</span>
+      <a href="tel:+212708959256">📞 +212 7 08 95 92 56</a>
       <a href="mailto:anasslasrypro@gmail.com">✉️ anasslasrypro@gmail.com</a>
       <a href="https://linkedin.com/in/anass-lasry" target="_blank" rel="noopener">💼 LinkedIn</a>
+      <a href="https://towproj.github.io/tow/" target="_blank" rel="noopener">🛠️ tow</a>
     </div>
     <div class="lang-toggle">
       <button id="btn-en" class="active" onclick="setLang('en')" title="English">
@@ -32,55 +41,101 @@
   <main id="content-en">
     <section class="profile">
       <h2>Profile</h2>
-      <p>SRE/DevOps Engineer with experience in observability, CI/CD automation, and cloud infrastructure (AWS, Kubernetes, GCP). Having contributed to production environments at Tenable and Worldline, I am looking for a position to deepen my expertise in large-scale system reliability.</p>
-    </section>
-
-    <section class="experience">
-      <h2>Experience</h2>
-      <div class="job">
-        <h3>Cloud & DevOps Engineer <span>@ Worldline</span></h3>
-        <p class="period">04/2025 – 09/2025 | Lille, France</p>
-        <div class="tech-tags">
-          <span class="tech-tag">Python</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenShift</span><span class="tech-tag">Helm</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Power BI</span><span class="tech-tag">GitLab</span>
-        </div>
-        <p><strong>Project:</strong> Capture Developers' Metrics Usage/Cloud</p>
-        <ul>
-          <li>Standardized development workflows and improved observability by making software metrics (GitLab, SonarQube) accessible and reliable for managers within Microsoft Teams.</li>
-          <li>Developed automated ETL pipelines to collect and process CI/CD and code quality metrics. Containerized jobs into Docker images and scheduled as CronJobs on OpenShift (Kubernetes).</li>
-          <li>Deployed a reusable MongoDB component via Helm in a private cloud. Optimized data processing to handle 6 months of production data in 5 minutes using bulk writes & aggregation pipelines.</li>
-          <li>Designed interactive Power BI dashboards integrated into Teams. Ensured full GDPR & internal security compliance.</li>
-        </ul>
-      </div>
-      <div class="job">
-        <h3>Site Reliability Engineer <span>@ Tenable</span></h3>
-        <p class="period">04/2024 – 09/2024 | Paris, France</p>
-        <div class="tech-tags">
-          <span class="tech-tag">Grafana</span><span class="tech-tag">Loki</span><span class="tech-tag">Azure Pipelines</span><span class="tech-tag">Jira</span><span class="tech-tag">Bash</span><span class="tech-tag">Azure</span><span class="tech-tag">Agile</span>
-        </div>
-        <p><strong>Project:</strong> Monitoring and Automation of NGINX Surveillance Stack</p>
-        <ul>
-          <li>Built comprehensive Grafana dashboards for NGINX log monitoring via Loki. Reduced Mean-Time-To-Awareness (MTTA) by 15 minutes through proactive alerting.</li>
-          <li>Automated test report generation & Jira updates via Azure Pipelines, accelerating release cycles by 30%.</li>
-          <li>Reduced component installation time to 1/3 by automating deployment tasks. Developed Bash scripts for repetitive operational tasks within Azure.</li>
-          <li>Worked in Agile (weekly cycles). Streamlined communication by eliminating redundant meetings through automated test reporting.</li>
-        </ul>
-      </div>
+      <p>SRE / DevOps Engineer (IMT Atlantique, INPT), Certified Kubernetes Administrator (CKA), with production experience at Tenable and Worldline in observability, CI/CD automation and cloud infrastructure. Creator of tow, an open-source Go tool that manages the lifecycle of multi-cloud Kubernetes clusters. Available immediately and open to relocation.</p>
     </section>
 
     <section class="project">
       <h2>Open Source Project</h2>
       <div class="project-card">
-        <h3>AutoK8S <span>(Personal Project)</span></h3>
-        <p class="period">01/2026 – Present</p>
-        <div class="tech-tags">
-          <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">Terraform</span><span class="tech-tag">GCP</span><span class="tech-tag">AWS</span><span class="tech-tag">Azure</span>
+        <div class="card-head">
+          <img src="logos/tow.svg" alt="tow logo" class="logo">
+          <div>
+            <h3>tow <span>(Personal Project)</span></h3>
+            <p class="period">01/2026 – Present</p>
+          </div>
         </div>
+        <p class="pitch">One file describes your Kubernetes cluster; tow builds it, keeps it as described, and takes it down, on AWS, GCP, Azure, Proxmox or your own machines.</p>
+        <p class="badges"><a href="https://www.bestpractices.dev/projects/16808" target="_blank" rel="noopener"><img alt="OpenSSF Best Practices" src="https://www.bestpractices.dev/projects/16808/badge"></a> <a href="https://codecov.io/gh/towproj/tow" target="_blank" rel="noopener"><img alt="Test coverage" src="https://codecov.io/gh/towproj/tow/graph/badge.svg"></a></p>
+        <div class="tech-tags">
+          <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenTofu</span><span class="tech-tag">AWS</span><span class="tech-tag">GCP</span><span class="tech-tag">Azure</span><span class="tech-tag">Proxmox</span><span class="tech-tag">Cilium</span><span class="tech-tag">GitHub Actions</span>
+        </div>
+        <p class="motivation">I built tow to learn Go and CLI design by solving a real problem: running Kubernetes the same way everywhere. tow is cloud-agnostic and pluggable. The same cluster file works on AWS, GCP, Azure, Proxmox or bare metal, with your choice of distribution (kubeadm or k3s), network (Cilium, Calico, flannel), storage (local-path, OpenEBS, Longhorn, NFS, SMB, cloud and Proxmox disks) and container runtime (containerd or CRI-O).</p>
         <ul>
-          <li>Building a command-line tool that creates and manages Kubernetes clusters in one command—on your laptop, in the cloud, or on your own servers.</li>
-          <li>Automates the hard parts: infrastructure setup, Kubernetes installation, upgrades, and backups—so engineers don't have to copy-paste docs.</li>
-          <li>Built with Go, designed to be simple to install (<code>apt install autok8s</code>) and simple to use (<code>autok8s init</code>).</li>
+          <li>Designed and built in Go a declarative Kubernetes lifecycle tool: provisioning with OpenTofu, upgrades and teardown on demand.</li>
+          <li>Validated cluster reliability: kubeadm clusters pass the official Kubernetes conformance suite (469/469) on AWS and GCP after a full lifecycle including an upgrade.</li>
+          <li>Automated critical operations: node-by-node upgrades, etcd backup/restore, certificate renewal, multi-control-plane HA.</li>
+          <li>Built a secure release pipeline: GitHub Actions CI, GoReleaser, signed apt/yum repositories, cosign signatures, SBOMs; earned the OpenSSF Best Practices badge.</li>
         </ul>
-        <a id="autok8s-link" href="#" target="_blank" class="github-btn">🔗 View on GitHub</a>
+        <p class="snippet-label">Example: a cluster on your own machines</p>
+        <div class="code-window">
+          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
+          <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
+<span class="k">kind</span>: <span class="v">Cluster</span>
+<span class="k">metadata</span>:
+  <span class="k">name</span>: <span class="v">lab</span>
+<span class="k">spec</span>:
+  <span class="k">flavor</span>: <span class="v">homelab</span>        <span class="c"># preset: k3s, flannel, traefik…</span>
+  <span class="k">infrastructure</span>:
+    <span class="k">provider</span>: <span class="v">byoh</span>       <span class="c"># or aws, gcp, azure, proxmox, local</span>
+    <span class="k">access</span>:
+      <span class="k">ssh</span>: {<span class="k">user</span>: <span class="v">pi</span>}
+  <span class="k">controlPlane</span>:
+    <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.10</span>}]
+  <span class="k">workers</span>:
+    - <span class="k">name</span>: <span class="v">pis</span>
+      <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.11</span>}, {<span class="k">host</span>: <span class="n">192.168.1.12</span>}]</code></pre>
+        </div>
+        <div class="code-window">
+          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
+          <pre><code><span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>  <span class="c"># preview, creates nothing</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml            <span class="c"># build, or update after editing</span>
+<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab            <span class="c"># machines, nodes, stuck pods</span>
+<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab            <span class="c"># tear it all down</span></code></pre>
+        </div>
+        <a id="tow-docs-link" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="github-btn">📖 Documentation</a>
+        <a id="tow-link" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="github-btn">🔗 View on GitHub</a>
+      </div>
+    </section>
+
+    <section class="experience">
+      <h2>Experience</h2>
+      <div class="job">
+        <div class="card-head">
+          <img src="logos/worldline.png" alt="Worldline logo" class="logo">
+          <div>
+            <h3>Cloud & DevOps Engineer <span>@ Worldline</span></h3>
+            <p class="period">04/2025 – 09/2025 | Lille, France</p>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Python</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenShift</span><span class="tech-tag">Helm</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Power BI</span><span class="tech-tag">GitLab</span>
+        </div>
+        <p><strong>Project:</strong> Capture Developers' Metrics Usage/Cloud</p>
+        <ul>
+          <li>Made GitLab and SonarQube metrics available to managers in Microsoft Teams.</li>
+          <li>Developed automated ETL pipelines to collect and process CI/CD and code quality metrics. Containerized jobs into Docker images and scheduled as CronJobs on OpenShift (Kubernetes).</li>
+          <li>Deployed a reusable MongoDB component via Helm in a private cloud. Optimized data processing to handle 6 months of production data in 5 minutes using bulk writes & aggregation pipelines.</li>
+          <li>Designed interactive Power BI dashboards integrated into Teams. Kept data handling GDPR-compliant.</li>
+        </ul>
+      </div>
+      <div class="job">
+        <div class="card-head">
+          <img src="logos/tenable.svg" alt="Tenable logo" class="logo">
+          <div>
+            <h3>Site Reliability Engineer <span>@ Tenable</span></h3>
+            <p class="period">04/2024 – 09/2024 | Paris, France</p>
+          </div>
+        </div>
+        <div class="tech-tags">
+          <span class="tech-tag">Grafana</span><span class="tech-tag">Loki</span><span class="tech-tag">Azure Pipelines</span><span class="tech-tag">Jira</span><span class="tech-tag">Bash</span><span class="tech-tag">Azure</span><span class="tech-tag">Agile</span>
+        </div>
+        <p><strong>Project:</strong> Monitoring and Automation of NGINX Surveillance Stack</p>
+        <ul>
+          <li>Built Grafana dashboards for NGINX log monitoring via Loki. Reduced Mean Time To Acknowledge (MTTA) by 15 minutes through proactive alerting.</li>
+          <li>Automated test report generation & Jira updates via Azure Pipelines, accelerating release cycles by 30%.</li>
+          <li>Reduced component installation time to 1/3 by automating deployment tasks. Developed Bash scripts for repetitive operational tasks within Azure.</li>
+          <li>Worked in weekly Agile cycles.</li>
+        </ul>
       </div>
     </section>
 
@@ -88,13 +143,13 @@
       <h2>Certifications</h2>
       <ul>
         <li><a href="https://www.credly.com/badges/a8597c57-a34b-4f57-ac9a-a76398a6cc36/public_url" target="_blank" rel="noopener">Certified Kubernetes Administrator (CKA)</a></li>
-        <li>AWS Certified Solutions Architect – Associate (SAA-C03) — Scheduled November 2026</li>
+        <li>AWS Certified Solutions Architect – Associate (SAA-C03) — Scheduled December 2026</li>
       </ul>
     </section>
 
     <section class="skills">
       <h2>Skills</h2>
-      <p><strong>Tech:</strong> Python, Go, Shell | AWS, GCP, Azure, Docker, Kubernetes, OpenShift, Terraform, Ansible, Helm | Prometheus, Grafana, Loki, GitLab CI/CD, Jenkins, SonarQube | MongoDB, Linux, OpenStack</p>
+      <p><strong>Tech:</strong> Python, Go, Shell | AWS, GCP, Azure, Docker, Kubernetes, OpenShift, Cilium, Terraform, OpenTofu, Ansible, Helm | Prometheus, Grafana, Loki, GitLab CI/CD, GitHub Actions, Jenkins, SonarQube, GoReleaser, cosign | MongoDB, Linux, OpenStack, Proxmox</p>
       <p><strong>Management:</strong> Jira, Agile, Scrum, Kanban</p>
       <p><strong>Languages:</strong> English (IELTS 7.5), French (C1), Arabic (native), German (A2)</p>
     </section>
@@ -102,12 +157,22 @@
     <section class="education">
       <h2>Education</h2>
       <div class="edu">
-        <h3>MEng in Software Engineering (Double Degree)</h3>
-        <p>IMT Atlantique (Télécom Bretagne) | Rennes, France | 2023 – 2025</p>
+        <div class="card-head">
+          <img src="logos/imt-atlantique.svg" alt="IMT Atlantique logo" class="logo logo-wide">
+          <div>
+            <h3>MEng in Software Engineering (Double Degree)</h3>
+            <p>IMT Atlantique (Télécom Bretagne) | Rennes, France | 2023 – 2025</p>
+          </div>
+        </div>
       </div>
       <div class="edu">
-        <h3>MEng in Software Engineering</h3>
-        <p>Institut National des Postes et Télécommunications | Rabat, Maroc | 2021 – 2024</p>
+        <div class="card-head">
+          <img src="logos/inpt.png" alt="INPT logo" class="logo logo-wide">
+          <div>
+            <h3>MEng in Software Engineering</h3>
+            <p>Institut National des Postes et Télécommunications | Rabat, Morocco | 2021 – 2024</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
@@ -115,28 +180,91 @@
   <main id="content-fr" style="display:none;">
     <section class="profile">
       <h2>Profil</h2>
-      <p>Ingénieur SRE/DevOps avec expérience en observabilité, automatisation CI/CD et infrastructure cloud (AWS, Kubernetes, GCP). Ayant contribué à des environnements de production chez Tenable et Worldline, je cherche un poste pour approfondir ma maîtrise de la fiabilité des systèmes à grande échelle.</p>
+      <p>Ingénieur SRE / DevOps (IMT Atlantique, INPT), certifié Kubernetes (CKA), avec une expérience en production chez Tenable et Worldline : observabilité, automatisation CI/CD et infrastructure cloud. Créateur de tow, un outil open-source en Go qui gère le cycle de vie de clusters Kubernetes multi-cloud. Disponible immédiatement et ouvert à la relocalisation.</p>
+    </section>
+
+    <section class="project">
+      <h2>Projet Open Source</h2>
+      <div class="project-card">
+        <div class="card-head">
+          <img src="logos/tow.svg" alt="Logo tow" class="logo">
+          <div>
+            <h3>tow <span>(Projet Personnel)</span></h3>
+            <p class="period">01/2026 – Présent</p>
+          </div>
+        </div>
+        <p class="pitch">Un seul fichier décrit votre cluster Kubernetes ; tow le construit, le maintient conforme à cette description, puis le supprime, sur AWS, GCP, Azure, Proxmox ou vos propres machines.</p>
+        <p class="badges"><a href="https://www.bestpractices.dev/projects/16808" target="_blank" rel="noopener"><img alt="OpenSSF Best Practices" src="https://www.bestpractices.dev/projects/16808/badge"></a> <a href="https://codecov.io/gh/towproj/tow" target="_blank" rel="noopener"><img alt="Test coverage" src="https://codecov.io/gh/towproj/tow/graph/badge.svg"></a></p>
+        <div class="tech-tags">
+          <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenTofu</span><span class="tech-tag">AWS</span><span class="tech-tag">GCP</span><span class="tech-tag">Azure</span><span class="tech-tag">Proxmox</span><span class="tech-tag">Cilium</span><span class="tech-tag">GitHub Actions</span>
+        </div>
+        <p class="motivation">J'ai créé tow pour apprendre Go et la conception d'outils en ligne de commande en résolvant un vrai problème : faire tourner Kubernetes de la même façon partout. tow est agnostique du cloud et modulaire : le même fichier de cluster fonctionne sur AWS, GCP, Azure, Proxmox ou bare metal, avec le choix de la distribution (kubeadm ou k3s), du réseau (Cilium, Calico, flannel), du stockage (local-path, OpenEBS, Longhorn, NFS, SMB, disques cloud et Proxmox) et du runtime de conteneurs (containerd ou CRI-O).</p>
+        <ul>
+          <li>Conception et développement en Go d'un outil déclaratif de gestion du cycle de vie Kubernetes : provisionnement avec OpenTofu, mises à jour et suppression à la demande.</li>
+          <li>Validation de la fiabilité des clusters créés : ils passent la suite officielle de conformité Kubernetes (469/469) sur AWS et GCP, après un cycle de vie complet incluant une mise à jour.</li>
+          <li>Automatisation des opérations critiques : mise à jour nœud par nœud, sauvegarde/restauration etcd, renouvellement des certificats, HA multi-control-plane.</li>
+          <li>Mise en place d'une chaîne de release sécurisée : CI GitHub Actions, GoReleaser, dépôts apt/yum signés, signatures cosign, SBOM ; badge OpenSSF Best Practices obtenu.</li>
+        </ul>
+        <p class="snippet-label">Exemple : un cluster sur vos propres machines</p>
+        <div class="code-window">
+          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>lab.yaml</div>
+          <pre><code><span class="k">apiVersion</span>: <span class="v">towproj.github.io/v1alpha1</span>
+<span class="k">kind</span>: <span class="v">Cluster</span>
+<span class="k">metadata</span>:
+  <span class="k">name</span>: <span class="v">lab</span>
+<span class="k">spec</span>:
+  <span class="k">flavor</span>: <span class="v">homelab</span>        <span class="c"># préréglage : k3s, flannel, traefik…</span>
+  <span class="k">infrastructure</span>:
+    <span class="k">provider</span>: <span class="v">byoh</span>       <span class="c"># ou aws, gcp, azure, proxmox, local</span>
+    <span class="k">access</span>:
+      <span class="k">ssh</span>: {<span class="k">user</span>: <span class="v">pi</span>}
+  <span class="k">controlPlane</span>:
+    <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.10</span>}]
+  <span class="k">workers</span>:
+    - <span class="k">name</span>: <span class="v">pis</span>
+      <span class="k">machines</span>: [{<span class="k">host</span>: <span class="n">192.168.1.11</span>}, {<span class="k">host</span>: <span class="n">192.168.1.12</span>}]</code></pre>
+        </div>
+        <div class="code-window">
+          <div class="code-title"><span class="dots"><i></i><i></i><i></i></span>terminal</div>
+          <pre><code><span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml <span class="f">--dry-run</span>  <span class="c"># aperçu, rien n'est créé</span>
+<span class="p">$</span> <span class="cmd">tow</span> apply <span class="f">-f</span> lab.yaml            <span class="c"># crée, ou met à jour après modification</span>
+<span class="p">$</span> <span class="cmd">tow</span> status <span class="f">--name</span> lab            <span class="c"># machines, nœuds, pods bloqués</span>
+<span class="p">$</span> <span class="cmd">tow</span> delete <span class="f">--name</span> lab            <span class="c"># supprime tout</span></code></pre>
+        </div>
+        <a id="tow-docs-link-fr" href="https://towproj.github.io/tow/" target="_blank" rel="noopener" class="github-btn">📖 Documentation</a>
+        <a id="tow-link-fr" href="https://github.com/towproj/tow" target="_blank" rel="noopener" class="github-btn">🔗 Voir sur GitHub</a>
+      </div>
     </section>
 
     <section class="experience">
       <h2>Expérience</h2>
       <div class="job">
-        <h3>Ingénieur Cloud & DevOps <span>@ Worldline</span></h3>
-        <p class="period">04/2025 – 09/2025 | Lille, France</p>
+        <div class="card-head">
+          <img src="logos/worldline.png" alt="Logo Worldline" class="logo">
+          <div>
+            <h3>Ingénieur Cloud & DevOps <span>@ Worldline</span></h3>
+            <p class="period">04/2025 – 09/2025 | Lille, France</p>
+          </div>
+        </div>
         <div class="tech-tags">
           <span class="tech-tag">Python</span><span class="tech-tag">Docker</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">OpenShift</span><span class="tech-tag">Helm</span><span class="tech-tag">MongoDB</span><span class="tech-tag">Power BI</span><span class="tech-tag">GitLab</span>
         </div>
         <p><strong>Projet :</strong> Capture Developers' Metrics Usage/Cloud</p>
         <ul>
-          <li>Standardisation des flux de travail et amélioration de l'observabilité en rendant les métriques logicielles (GitLab, SonarQube) accessibles et fiables pour les managers via Microsoft Teams.</li>
+          <li>Mise à disposition des métriques GitLab et SonarQube pour les managers dans Microsoft Teams.</li>
           <li>Développement de pipelines ETL automatisés en Python. Conteneurisation avec Docker et planification via CronJobs sur OpenShift (Kubernetes).</li>
-          <li>Déploiement d'un composant MongoDB réutilisable via Helm dans un cloud privé. Optimisation du traitement : 6 mois de données traités en 5 min grâce aux écritures en vrac et pipelines d'agrégation.</li>
-          <li>Conception de tableaux de bord Power BI interactifs intégrés à Teams. Garantie de la conformité RGPD et sécurité interne.</li>
+          <li>Déploiement d'un composant MongoDB réutilisable via Helm dans un cloud privé. Optimisation du traitement : 6 mois de données traités en 5 min grâce aux écritures groupées (bulk writes) et pipelines d'agrégation.</li>
+          <li>Conception de tableaux de bord Power BI interactifs intégrés à Teams. Traitement des données conforme au RGPD.</li>
         </ul>
       </div>
       <div class="job">
-        <h3>Ingénieur SRE <span>@ Tenable</span></h3>
-        <p class="period">04/2024 – 09/2024 | Paris, France</p>
+        <div class="card-head">
+          <img src="logos/tenable.svg" alt="Logo Tenable" class="logo">
+          <div>
+            <h3>Ingénieur SRE <span>@ Tenable</span></h3>
+            <p class="period">04/2024 – 09/2024 | Paris, France</p>
+          </div>
+        </div>
         <div class="tech-tags">
           <span class="tech-tag">Grafana</span><span class="tech-tag">Loki</span><span class="tech-tag">Azure Pipelines</span><span class="tech-tag">Jira</span><span class="tech-tag">Bash</span><span class="tech-tag">Azure</span><span class="tech-tag">Agile</span>
         </div>
@@ -145,25 +273,8 @@
           <li>Création de dashboards Grafana pour la supervision des logs NGINX via Loki. Réduction du MTTA de 15 min via des alertes proactives.</li>
           <li>Automatisation des rapports de test et mises à jour Jira via Azure Pipelines, accélérant les cycles de release de 30 %.</li>
           <li>Réduction du temps d'installation à 1/3 par automatisation des déploiements. Développement de scripts Bash pour tâches répétitives sur Azure.</li>
-          <li>Évolution en Agile (cycles hebdomadaires). Fluidification des communications en supprimant les réunions redondantes via le reporting automatisé.</li>
+          <li>Travail en Agile (cycles hebdomadaires).</li>
         </ul>
-      </div>
-    </section>
-
-    <section class="project">
-      <h2>Projet Open Source</h2>
-      <div class="project-card">
-        <h3>AutoK8S <span>(Projet Personnel)</span></h3>
-        <p class="period">01/2026 – Présent</p>
-        <div class="tech-tags">
-          <span class="tech-tag">Go</span><span class="tech-tag">Kubernetes</span><span class="tech-tag">Terraform</span><span class="tech-tag">GCP</span><span class="tech-tag">AWS</span><span class="tech-tag">Azure</span>
-        </div>
-        <ul>
-          <li>Développement d'un outil en ligne de commande permettant de créer et gérer des clusters Kubernetes en une seule commande—sur un ordinateur portable, dans le cloud ou sur des serveurs dédiés.</li>
-          <li>Automatise les tâches complexes : configuration de l'infrastructure, installation de Kubernetes, mises à jour et sauvegardes—pour que les ingénieurs n'aient plus à copier-coller de la documentation.</li>
-          <li>Développé en Go, conçu pour être simple à installer (<code>apt install autok8s</code>) et simple à utiliser (<code>autok8s init</code>).</li>
-        </ul>
-        <a id="autok8s-link-fr" href="#" target="_blank" class="github-btn">🔗 Voir sur GitHub</a>
       </div>
     </section>
 
@@ -171,13 +282,13 @@
       <h2>Certifications</h2>
       <ul>
         <li><a href="https://www.credly.com/badges/a8597c57-a34b-4f57-ac9a-a76398a6cc36/public_url" target="_blank" rel="noopener">Certified Kubernetes Administrator (CKA)</a></li>
-        <li>AWS Certified Solutions Architect – Associate (SAA-C03) — Prévue pour novembre 2026</li>
+        <li>AWS Certified Solutions Architect – Associate (SAA-C03) — Prévue pour décembre 2026</li>
       </ul>
     </section>
 
     <section class="skills">
       <h2>Compétences</h2>
-      <p><strong>Tech :</strong> Python, Go, Shell | AWS, GCP, Azure, Docker, Kubernetes, OpenShift, Terraform, Ansible, Helm | Prometheus, Grafana, Loki, GitLab CI/CD, Jenkins, SonarQube | MongoDB, Linux, OpenStack</p>
+      <p><strong>Tech :</strong> Python, Go, Shell | AWS, GCP, Azure, Docker, Kubernetes, OpenShift, Cilium, Terraform, OpenTofu, Ansible, Helm | Prometheus, Grafana, Loki, GitLab CI/CD, GitHub Actions, Jenkins, SonarQube, GoReleaser, cosign | MongoDB, Linux, OpenStack, Proxmox</p>
       <p><strong>Gestion :</strong> Jira, Agile, Scrum, Kanban</p>
       <p><strong>Langues :</strong> Anglais (IELTS 7.5), Français (C1), Arabe (natif), Allemand (A2)</p>
     </section>
@@ -185,12 +296,22 @@
     <section class="education">
       <h2>Formation</h2>
       <div class="edu">
-        <h3>Diplôme d'ingénieur en Génie Logiciel (Double Diplôme)</h3>
-        <p>IMT Atlantique (Télécom Bretagne) | Rennes, France | 2023 – 2025</p>
+        <div class="card-head">
+          <img src="logos/imt-atlantique.svg" alt="Logo IMT Atlantique" class="logo logo-wide">
+          <div>
+            <h3>Diplôme d'ingénieur en Génie Logiciel (Double Diplôme)</h3>
+            <p>IMT Atlantique (Télécom Bretagne) | Rennes, France | 2023 – 2025</p>
+          </div>
+        </div>
       </div>
       <div class="edu">
-        <h3>Diplôme d'ingénieur en Génie Logiciel</h3>
-        <p>Institut National des Postes et Télécommunications | Rabat, Maroc | 2021 – 2024</p>
+        <div class="card-head">
+          <img src="logos/inpt.png" alt="Logo INPT" class="logo logo-wide">
+          <div>
+            <h3>Diplôme d'ingénieur en Génie Logiciel</h3>
+            <p>Institut National des Postes et Télécommunications | Rabat, Maroc | 2021 – 2024</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
